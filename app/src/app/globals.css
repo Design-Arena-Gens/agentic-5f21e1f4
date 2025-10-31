@@ -1,0 +1,43 @@
+:root {
+  --bg-start: #051937;
+  --bg-end: #00c9a7;
+  --surface: rgba(255, 255, 255, 0.08);
+  --surface-strong: rgba(255, 255, 255, 0.12);
+  --surface-border: rgba(255, 255, 255, 0.18);
+  --surface-gradient: linear-gradient(145deg, rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.05));
+  --text-strong: #f8fafc;
+  --text-muted: rgba(248, 250, 252, 0.72);
+  --accent: #8cf1e2;
+  --accent-strong: #33dbc0;
+  --accent-soft: rgba(140, 241, 226, 0.22);
+  --warning: #fb7185;
+  color-scheme: dark;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  background: radial-gradient(circle at top, rgba(51, 219, 192, 0.12), transparent 45%),
+    radial-gradient(circle at 20% 80%, rgba(140, 241, 226, 0.16), transparent 40%),
+    radial-gradient(circle at 80% 80%, rgba(252, 211, 77, 0.12), transparent 50%),
+    linear-gradient(135deg, var(--bg-start), var(--bg-end));
+}
+
+body {
+  color: var(--text-muted);
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
